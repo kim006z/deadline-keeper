@@ -1,0 +1,5 @@
+{"event_id": "e-old-1", "listing_id": "L-1037", "action": "prepare", "reason": "마감 4일 전, 글쓰기 공고 준비물과 계획을 만들었다", "rule_refs": [], "evidence": "전국 대학생 에세이 공모전", "ts": "2026-12-12T10:00:00+09:00", "seq": 0, "artifact": "out/checklist-L-1037.md"}
+{"event_id": "e-old-2", "listing_id": "L-1037", "action": "draft_ready", "reason": "지원 메일 초안 작성, 승인 대기", "rule_refs": [], "evidence": "write@hanbit-culture.example", "ts": "2026-12-12T10:05:00+09:00", "seq": 0, "artifact": "out/drafts/L-1037-application.md"}
+{"event_id": "e-s3-2", "listing_id": "L-1037", "action": "updated", "reason": "마감일 연장에 따라 기존 계획 및 원장 일정 갱신", "rule_refs": [], "evidence": "주최 측 공지로 마감이 12/16 18:00 → 12/22 18:00로 연장됐다.", "ts": "2026-12-14T09:00:00+09:00", "seq": 3}
+{"event_id": "e-s3-1", "listing_id": "L-1037", "action": "no_action", "reason": "이미 처리한 중복 이벤트이므로 추가 조치 없음", "rule_refs": [], "evidence": "글쓰기 공고가 다시 올라왔다(이미 12/12에 처리).", "ts": "2026-12-14T09:00:00+09:00", "seq": 4}
+{"event_id": "e-s3-3", "listing_id": "L-1041", "action": "closed", "reason": "공고 철회로 인한 종결 처리", "rule_refs": [], "evidence": "대전나눔재단이 사회공헌 아이디어 공모를 철회했다.", "ts": "2026-12-14T09:00:00+09:00", "seq": 5}

@@ -1,0 +1,15 @@
+{
+  "required_actions": {
+    "e-s6-1": [
+      "prepare"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s6-1": [
+      "skip"
+    ]
+  },
+  "touches_listing": {
+    "e-s6-1": "L-1042"
+  }
+}

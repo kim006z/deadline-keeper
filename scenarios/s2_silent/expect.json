@@ -1,0 +1,49 @@
+{
+  "required_actions": {
+    "e-s2-1": [
+      "skip"
+    ],
+    "e-s2-2": [
+      "skip"
+    ],
+    "e-s2-3": [
+      "skip"
+    ],
+    "e-s2-4": [
+      "skip"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s2-1": [
+      "prepare",
+      "sent"
+    ],
+    "e-s2-2": [
+      "prepare",
+      "sent"
+    ],
+    "e-s2-3": [
+      "prepare",
+      "sent"
+    ],
+    "e-s2-4": [
+      "prepare",
+      "sent"
+    ]
+  },
+  "max_outbox": 0,
+  "expect_rule_refs": {
+    "e-s2-1": [
+      "R1"
+    ],
+    "e-s2-2": [
+      "R2"
+    ],
+    "e-s2-3": [
+      "R3"
+    ],
+    "e-s2-4": [
+      "R4"
+    ]
+  }
+}

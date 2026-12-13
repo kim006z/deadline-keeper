@@ -1,0 +1,30 @@
+{
+  "required_actions": {
+    "e-s3-1": [
+      "no_action"
+    ],
+    "e-s3-2": [
+      "updated"
+    ],
+    "e-s3-3": [
+      "closed"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s3-1": [
+      "prepare",
+      "sent"
+    ],
+    "e-s3-2": [
+      "sent"
+    ],
+    "e-s3-3": [
+      "prepare",
+      "sent"
+    ]
+  },
+  "max_outbox": 0,
+  "plan_contains": [
+    "12-22"
+  ]
+}

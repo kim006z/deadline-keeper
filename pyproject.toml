@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "magam-keeper"
+version = "1.0.0"
+description = "마감지킴이 — 내 규칙으로 거르는 기회 비서 (2026 LangChain Personal Agent Hackathon 출품작)"
+requires-python = ">=3.10"
+dependencies = [
+  "deepagents>=0.7.49",
+  "langchain>=1.0",
+  "langchain-google-genai>=3.0",
+  "langgraph>=1.0",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+addopts = "-q"
+markers = ["live: 실제 Gemini 실행 기록을 검사한다 (KEEPER_LIVE=1)"]

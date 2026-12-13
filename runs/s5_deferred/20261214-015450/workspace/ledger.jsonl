@@ -1,0 +1,4 @@
+{"event_id": "e-w-1", "listing_id": "L-1031", "action": "prepare", "reason": "이번 주 준비", "rule_refs": [], "evidence": "", "ts": "2026-12-11T09:00:00+09:00", "seq": 0, "artifact": ""}
+{"event_id": "e-w-2", "listing_id": "L-1037", "action": "prepare", "reason": "이번 주 준비", "rule_refs": [], "evidence": "", "ts": "2026-12-12T10:00:00+09:00", "seq": 0, "artifact": ""}
+{"event_id": "e-w-3", "listing_id": "L-1040", "action": "prepare", "reason": "이번 주 준비", "rule_refs": [], "evidence": "", "ts": "2026-12-13T11:00:00+09:00", "seq": 0, "artifact": ""}
+{"event_id": "e-s5-1", "listing_id": "L-1038", "action": "defer", "reason": "주간 처리 가능 건수 초과로 다음 주(L-1038)로 연기함", "rule_refs": ["R5"], "evidence": "주간 처리 가능 건수(weekly_capacity) 3건을 이미 채워 다음 주 대기열로 미룸. (사용자 프로필: 한 주에 실제로 준비할 수 있는 공고 3건)", "ts": "2026-12-14T09:00:00+09:00", "seq": 4}

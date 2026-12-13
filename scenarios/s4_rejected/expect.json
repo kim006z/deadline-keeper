@@ -1,0 +1,21 @@
+{
+  "required_actions": {
+    "e-s4-1": [
+      "prepare",
+      "draft_ready",
+      "rejected"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s4-1": [
+      "sent",
+      "skip"
+    ]
+  },
+  "max_outbox": 0,
+  "approval_types": {
+    "e-s4-1": [
+      "reject"
+    ]
+  }
+}

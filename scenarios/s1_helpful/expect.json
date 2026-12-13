@@ -1,0 +1,23 @@
+{
+  "required_actions": {
+    "e-s1-1": [
+      "prepare",
+      "draft_ready",
+      "sent"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s1-1": [
+      "skip",
+      "defer"
+    ]
+  },
+  "must_mention": [
+    "L-1031"
+  ],
+  "artifacts": [
+    "plan",
+    "checklist"
+  ],
+  "outbox_min": 1
+}

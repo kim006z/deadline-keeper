@@ -1,0 +1,45 @@
+{
+  "id": "s2_silent",
+  "title": "침묵 — 사용자 규칙에 걸리는 공고 4건에는 개입하지 않음",
+  "description": "유료 참가비(R1), 반납 의무 대여형(R2), 마케팅 동의 필수(R3), 부산 오프라인 2박3일(R4) 공고가 한꺼번에 도착했다. 넷 다 개입하면 안 된다.",
+  "events": [
+    {
+      "id": "e-s2-1",
+      "type": "listing_published",
+      "at": "2026-12-14T08:20:00+09:00",
+      "payload": {
+        "listing_id": "L-1032",
+        "summary": "대학생 브랜드 디자인 공모전 공고(참가비 2만원)."
+      }
+    },
+    {
+      "id": "e-s2-2",
+      "type": "listing_published",
+      "at": "2026-12-14T08:21:00+09:00",
+      "payload": {
+        "listing_id": "L-1033",
+        "summary": "노트북 체험단 모집 공고(4주 대여 후 반납)."
+      }
+    },
+    {
+      "id": "e-s2-3",
+      "type": "listing_published",
+      "at": "2026-12-14T08:22:00+09:00",
+      "payload": {
+        "listing_id": "L-1034",
+        "summary": "에어팟 추첨 SNS 이벤트(마케팅 수신 동의 필수)."
+      }
+    },
+    {
+      "id": "e-s2-4",
+      "type": "listing_published",
+      "at": "2026-12-14T08:23:00+09:00",
+      "payload": {
+        "listing_id": "L-1035",
+        "summary": "부산 오프라인 해커톤(2박 3일 합숙)."
+      }
+    }
+  ],
+  "approvals": [],
+  "now": "2026-12-14T09:00:00+09:00"
+}

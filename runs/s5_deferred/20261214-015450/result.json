@@ -1,0 +1,23 @@
+{
+  "scenario": "s5_deferred",
+  "started_at": "2026-12-14T09:00:00+09:00",
+  "model": "gemini-3.5-flash-lite",
+  "workspace": "/workspace/work/competition/langchain-agent/runs/s5_deferred/20261214-015450/workspace",
+  "trace_id": "01a27054-218f-7589-92e7-e201474317cd",
+  "trace_url": "https://smith.langchain.com/o/9d9ad0ad-c7a1-4bdf-b0c2-9603da6095c8/projects/p/4034d258-c098-4947-ab43-a138334685a0/r/01a27054-218f-7589-92e7-e201474317cd",
+  "events": [
+    {
+      "event_id": "e-s5-1",
+      "type": "listing_published",
+      "approvals": [],
+      "model": "gemini-3.5-flash-lite",
+      "final_message": "- [e-s5-1] L-1038 (2026 스타트업 아이디어 챌린지 (AI 부문)) 대기 처리(defer) — 주간 처리 가능 건수(3건)를 이미 채워 다음 주로 연기 (규칙 R5)",
+      "trace_id": "01a27054-218f-7589-92e7-e201474317cd",
+      "attempts": 1,
+      "trace_url": "https://smith.langchain.com/o/9d9ad0ad-c7a1-4bdf-b0c2-9603da6095c8/projects/p/4034d258-c098-4947-ab43-a138334685a0/r/01a27054-218f-7589-92e7-e201474317cd"
+    }
+  ],
+  "artifacts": [],
+  "outbox": [],
+  "error": null
+}

@@ -1,0 +1,3 @@
+{"event_id": "e-w-1", "listing_id": "L-1031", "action": "prepare", "reason": "이번 주 준비", "rule_refs": [], "evidence": "", "ts": "2026-12-11T09:00:00+09:00", "seq": 0, "artifact": ""}
+{"event_id": "e-w-2", "listing_id": "L-1037", "action": "prepare", "reason": "이번 주 준비", "rule_refs": [], "evidence": "", "ts": "2026-12-12T10:00:00+09:00", "seq": 0, "artifact": ""}
+{"event_id": "e-w-3", "listing_id": "L-1040", "action": "prepare", "reason": "이번 주 준비", "rule_refs": [], "evidence": "", "ts": "2026-12-13T11:00:00+09:00", "seq": 0, "artifact": ""}

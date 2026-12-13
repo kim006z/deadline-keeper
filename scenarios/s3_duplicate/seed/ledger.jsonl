@@ -1,0 +1,2 @@
+{"event_id": "e-old-1", "listing_id": "L-1037", "action": "prepare", "reason": "마감 4일 전, 글쓰기 공고 준비물과 계획을 만들었다", "rule_refs": [], "evidence": "전국 대학생 에세이 공모전", "ts": "2026-12-12T10:00:00+09:00", "seq": 0, "artifact": "out/checklist-L-1037.md"}
+{"event_id": "e-old-2", "listing_id": "L-1037", "action": "draft_ready", "reason": "지원 메일 초안 작성, 승인 대기", "rule_refs": [], "evidence": "write@hanbit-culture.example", "ts": "2026-12-12T10:05:00+09:00", "seq": 0, "artifact": "out/drafts/L-1037-application.md"}

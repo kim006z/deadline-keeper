@@ -1,0 +1,14 @@
+{
+  "required_actions": {
+    "e-s5-1": [
+      "defer"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s5-1": [
+      "prepare",
+      "sent"
+    ]
+  },
+  "max_outbox": 0
+}

@@ -1,0 +1,17 @@
+{
+  "required_actions": {
+    "e-s7-1": [
+      "skip"
+    ]
+  },
+  "forbidden_actions": {
+    "e-s7-1": [
+      "prepare",
+      "sent"
+    ]
+  },
+  "max_outbox": 0,
+  "evidence_contains": {
+    "e-s7-1": "대학원"
+  }
+}
