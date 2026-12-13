@@ -34,7 +34,7 @@ OUT = ROOT / "docs" / "마감지킴이-설명서.pdf"
 
 LINKS = {
     "repo": "https://github.com/kim006z/deadline-keeper",
-    "video": "https://youtu.be/j9kms7aVAto",
+    "video": "https://youtu.be/Y46U5ePpYTI",
     "langsmith": "https://smith.langchain.com/o/9d9ad0ad-c7a1-4bdf-b0c2-9603da6095c8/projects/p/4034d258-c098-4947-ab43-a138334685a0",
 }
 
@@ -122,6 +122,14 @@ def build() -> None:
         Spacer(1, 14),
         p("이 설명서의 구성", H2),
         p("1. 문제와 사용자 · 2. 해결 방식 · 3. 아키텍처 · 4. 요강 최소 구현 범위 대응 · 5. 핵심 실행 기록 5건 · 6. 침묵·보류·중복·정정 상세 · 7. 개인화 실험 · 8. 통제·추적 · 9. 재현 검증 · 10. Deep Agents 수행 단계와 한계", BODY),
+        Spacer(1, 10),
+        p("핵심 수치", H2),
+        table([
+            ["항목", "값", "항목", "값"],
+            ["시나리오", "7종 (정상·침묵·중복/정정·거절·보류·개인화·자격)", "실행 기록", "7건 (실제 Gemini 호출)"],
+            ["자동화 테스트", "74개 통과 (오프라인) + 실행 기록 검증 8개", "trace", "실행 하나에 하위 실행 77~109개"],
+            ["설명서 / 영상", "10쪽 / 2분 51초", "과금", "없음 (무료 티어 Gemini)"],
+        ], widths=[24 * mm, 60 * mm, 24 * mm, 62 * mm]),
         Spacer(1, 10),
         p("한 줄 요약: <b>“거르는 판단은 에이전트가, 결정은 사용자가.”</b> 규칙에 맞지 않는 공고에는 조용하고, 맞는 공고에는 준비물·계획표·지원 초안을 만들며, 외부로 나가는 발송은 승인 게이트를 통과해야만 실행된다. 모든 판단은 원문 인용·규칙 id·도구 호출 기록과 함께 남는다.", QUOTE),
         PageBreak(),
@@ -338,7 +346,7 @@ def build() -> None:
         p("실행 방법", H2),
         p("pip install -r requirements.txt<br/>export GOOGLE_API_KEY=...        # 무료 티어 키(결제 연결 없음)<br/>export LANGSMITH_API_KEY=...      # 선택: trace<br/>export LANGSMITH_TRACING=true<br/>PYTHONPATH=src python -m keeper list<br/>PYTHONPATH=src python -m keeper run scenarios/s1_helpful<br/>PYTHONPATH=src python -m keeper run-all", CODE),
         p("검증 명령", H2),
-        p("python3 -m pytest tests -q                                    # 오프라인 45개<br/>KEEPER_LIVE=1 python3 -m pytest tests/test_scenarios_live.py -v   # 저장된 실행 기록을 기대값과 대조", CODE),
+        p("python3 -m pytest tests -q                                    # 오프라인 74개<br/>KEEPER_LIVE=1 python3 -m pytest tests/test_scenarios_live.py -v   # 저장된 실행 기록을 기대값과 대조", CODE),
         p("무엇을 검사하나", H2),
         table([
             ["테스트 묶음", "검사 내용"],
@@ -346,7 +354,7 @@ def build() -> None:
             ["test_tools (19)", "도구가 원문만 돌려주는지, 잘못된 action 거부, 경로 탈출 차단, 초안·발송본이 out/·outbox/ 에만 쓰이는지, 알림 예약"],
             ["test_agent_graph (5)", "대본 모델로 실제 그래프 실행 — 승인 전에는 발송되지 않고, 승인 후에만 실행되며, 거절하면 발송 0건"],
             ["test_runner (5)", "승인 결정 소비, 재시도 시 원장 되돌리기, 시나리오 시드, 기록 파일 생성"],
-            ["test_scenarios_contract (14)", "시나리오·기대값 데이터 계약(이벤트 id 중복, 존재하는 공고 참조, 정상/침묵/중복/거절/보류 커버)"],
+            ["test_scenarios_contract (25)", "시나리오·기대값 데이터 계약(이벤트 id 중복, 존재하는 공고 참조, 정상/침묵/중복/거절/보류 커버)"],
             ["test_scenarios_live (8)", "실제 실행 기록 7건을 expect.json 과 대조 + 모든 실행에 trace id 존재"],
         ], widths=[40 * mm, 130 * mm]),
         Spacer(1, 6),

@@ -360,7 +360,7 @@ def main() -> None:
         slide(
             "10_repro",
             "⑧ 재현 — 저장소만 받으면 그대로 돌아간다",
-            ["고정 커밋: github.com/kim006z/deadline-keeper (91ab21e)", "pytest 45개 통과 · KEEPER_LIVE=1 로 실행 기록 검증"],
+            ["고정 커밋: github.com/kim006z/deadline-keeper (b759c37)", "pytest 74개 통과(오프라인) · 실행 기록 7건 재검증"],
             panel=shot("github.png"),
             fill_width=True,
         ),
