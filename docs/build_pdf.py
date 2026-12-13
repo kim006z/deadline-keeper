@@ -335,7 +335,10 @@ def build() -> None:
         p("거절 기록 예시(s4_rejected 원장): <font face='KRMono'>action=rejected, reason=“사용자 승인 거절에 따라 지원을 반려 및 중단합니다.”, evidence=“사용자가 send_application_email 승인 단계에서 반려함 (사유: 이번 주는 무리야. 다음에 하자.)”</font>", QUOTE),
         p("추적 — 파일 원장 + LangSmith", H2),
         p("원장은 append-only JSONL 이고, 각 행에 seq·event_id·listing_id·action·reason·rule_refs·evidence·artifact 가 있다. LangSmith 에는 모델 입출력·도구 호출·소요 시간이 모두 남아, 판단이 어디서 나왔는지 되짚을 수 있다. s1 이벤트 하나에 하위 실행 77개, s4 는 109개가 기록됐다.", BODY),
-        p("추적 링크: " + LINKS["langsmith"], SMALL),
+        p("추적 링크(로그인): " + LINKS["langsmith"], SMALL),
+        p("공개 trace(로그인 없이 열람, 전체 7건은 저장소 docs/public-traces.md):<br/>"
+          "s1 정상·승인·발송 — https://smith.langchain.com/public/a1e640a7-e08b-4e47-b9e3-c82700950b39/r/01a27056-08b4-744c-bc0e-6c33d88b2bb8<br/>"
+          "s4 승인 거절 — https://smith.langchain.com/public/d97dd7f3-a7e4-440c-8dff-dead05abe948/r/01a27056-e547-76dd-813f-db9b06ed26e5", SMALL),
         PageBreak(),
     ]
 
