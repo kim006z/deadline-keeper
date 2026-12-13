@@ -4,6 +4,7 @@
 
 > 2026 LangChain Personal Agent Hackathon (LangChain KR × AIFactory) 출품작
 > 제작: 김정현 (Junghyun Kim) · 개인 참가
+> 10쪽 설명서: [`docs/마감지킴이-설명서.pdf`](docs/마감지킴이-설명서.pdf) · 시연 영상(2:51): https://youtu.be/j9kms7aVAto
 > Deep Agents + LangGraph + langchain-google-genai (무료 티어 Gemini)
 
 ---

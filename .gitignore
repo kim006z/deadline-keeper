@@ -8,3 +8,4 @@ scratch/
 docs/*.html
 docs/video/
 docs/page*.png
+dist/
